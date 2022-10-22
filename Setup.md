@@ -64,3 +64,6 @@ VRChat generates OSC configs whenever you first switch into an avatar. If you up
 Go to `%appdata%\..\LocalLow\VRChat\VRChat`. If this is your first time using OSC, you can simply delete the entire `OSC` folder. Otherwise, find the .json file that corresponds to the avatar you want to use, and either delete it or edit it to include the `ShockMe`, `ShockStrength` and `ShockDuration` parameters.
 
 Now all that's left to do is enable OSC ingame in the action menu, and switch into your avatar! Enjoy.
+
+# Running the program
+Simply run `BottomGear.exe` and it will do the rest for you, assuming you setup your config.json correctly. It will automatically connect to VRChat OSC and start receiving messages and sending shocks.
