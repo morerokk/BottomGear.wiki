@@ -76,6 +76,7 @@ First, enable the `Debug` option under `PiShockConfig` in `config.json`. When yo
 **The API requests are appearing in the console:**  
 If the requests appear in the console, then your avatar is setup correctly and the application is running, but the API is not acknowledging it or your shock device is not receiving any messages. Test out your device manually via the website. If shocks work on the website, that means you probably entered an invalid API key or invalid share code. Try regenerating your API key and generate a new share code. Sharecodes will sometimes stop working for unknown reasons.
 
+The application may also be blocked by a firewall. Verify that your firewall is not blocking the application.
 
 **The API requests are NOT appearing in the console:**  
 This means there is an issue between the communication of your avatar and the OSC application. Verify that OSC is enabled in VRChat, verify that your parameters are set up properly, and verify that your avatar's OSC JSON configuration file is setup correctly. You may also have other applications (such as other OSC applications) running on the same ports. Try closing these.
