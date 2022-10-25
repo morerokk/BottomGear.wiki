@@ -68,7 +68,7 @@ Now all that's left to do is enable OSC ingame in the action menu, and switch in
 # Running the program
 Simply run `BottomGear.exe` and it will do the rest for you, assuming you setup your config.json correctly. It will automatically connect to VRChat OSC and start receiving messages and sending shocks.
 
-# Troubleshooting
+## Troubleshooting
 Did you follow this guide but it doesn't seem to be working? Here's a small step by step guide to get you started in troubleshooting issues.
 
 First, enable the `Debug` option under `PiShockConfig` in `config.json`. When you would normally get shocked, you should see the API request appear in the console.
